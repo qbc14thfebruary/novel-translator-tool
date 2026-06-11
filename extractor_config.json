@@ -1,0 +1,45 @@
+{
+  "default": {
+    "title_selector": "h1",
+    "content_selectors": [
+      ".content p",
+      "#content p",
+      "div[class*=\"content\"] p",
+      "div[id*=\"content\"] p"
+    ],
+    "blacklist_selectors": [
+      ".ads",
+      ".quangcao",
+      "script",
+      "style",
+      "a[href*='tele']"
+    ]
+  },
+  "sites": [
+    {
+      "domain": "ttks.tw",
+      "title_selector": "h1, .chapter-title, a.chapter-title",
+      "content_selectors": [
+        "div[class*=\"content\"] p",
+        "div[id*=\"content\"] p",
+        ".content p",
+        "#content p"
+      ],
+      "blacklist_selectors": [
+        ".ads-holder",
+        "p:-soup-contains('ttks')"
+      ]
+    },
+    {
+      "domain": "tangthuvien.vn",
+      "title_selector": "h2.story-name, h4.chapter-name",
+      "content_selectors": [
+        ".box-chap p",
+        ".chap-content p"
+      ],
+      "blacklist_selectors": [
+        ".cz-notice"
+      ]
+    }
+  ]
+}
