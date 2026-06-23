@@ -1,0 +1,52 @@
+{
+  "default": {
+    "title_selector": "h1",
+    "type": "html",
+    "content_selectors": [
+      ".content p",
+      "#content p",
+      "div[class*=\"content\"] p",
+      "div[id*=\"content\"] p"
+    ],
+    "blacklist_selectors": [
+      ".ads",
+      ".quangcao",
+      "script",
+      "style",
+      "a[href*='tele']"
+    ]
+  },
+  "sites": [
+    {
+      "domain": "ttks.tw",
+      "type": "html",
+      "title_selector": "h1, .chapter-title, a.chapter-title",
+      "content_selectors": [
+        "div[class*=\"content\"] p",
+        "div[id*=\"content\"] p",
+        ".content p",
+        "#content p"
+      ],
+      "blacklist_selectors": [
+        ".ads-holder",
+        "p:-soup-contains('ttks')",
+        "p:-soup-contains('𝖙𝖙𝖐𝖘.𝖙𝖜')"
+      ]
+    },
+    {
+      "domain": "twkan.com",
+      "type": "html",
+      "title_selector": "h2.story-name, h4.chapter-name",
+      "content_selectors": [
+        "#txtcontent0"
+      ],
+      "blacklist_selectors": [
+        ".cz-notice"
+      ]
+    },
+    {
+      "domain": "truyenhay.io.vn",
+      "type": "api"
+    }
+  ]
+}
